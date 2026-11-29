@@ -1,0 +1,79 @@
+name: foodapp
+description: A new Flutter project.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0" # Ensure your Dart SDK version is set accordingly
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase Core for initialization
+  firebase_core: ^2.10.0
+
+  # Add Firebase Authentication if you plan to use it
+  firebase_auth: ^4.7.1
+
+  # Firestore for storing user data or other backend purposes
+  cloud_firestore: ^4.9.0
+
+  # Firebase storage for storing user profile and datadog_flutter_plugin:
+  firebase_storage: ^11.6.0
+
+  # google sign in
+  google_sign_in: ^6.0.2
+
+  # For Flutter-specific icons and themes
+  cupertino_icons: ^1.0.8
+
+  # Other dependencies you already have
+  lottie: ^3.1.2
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.3.2
+  provider: ^6.1.2
+  image_picker: ^1.1.2
+  http: ^1.2.2
+  geolocator: ^13.0.1
+  geocoding: ^3.0.0
+  intl: ^0.19.0
+  font_awesome_flutter: ^10.7.0
+  firebase_messaging: ^14.7.10
+  firebase_analytics: ^10.8.0
+  flutter_slidable: ^3.1.1
+  permission_handler: ^10.2.0
+  photo_view: ^0.14.0
+  url_launcher: ^6.1.7
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  assets:
+    - assets/animations/Animation - 1724060501062.json
+    - assets/images/Burger.jpg
+    - assets/images/Dessert.jpg
+    - assets/images/Pasta.jpg
+    - assets/images/Pizza.jpg
+    - assets/images/Salad.jpg
+    - assets/images/sale1.png
+    - assets/images/sale2.png
+    - assets/images/sale3.png
+    - assets/images/Steak.jpg
+    - assets/images/Pizza Palace.jpg
+    - assets/images/Burger World.jpg
+    - assets/images/Zingerburger.jpg
+    - assets/images/pepperonipizza.jpg
+    - assets/images/Chickenburger.jpg
+    - assets/images/veggiepizza.jpg
+    - assets/images/logo.png
+    - assets/icons/jazzcash.icon.png
+    - assets/icons/easypaisa.icon.png
+    - assets/icons/google_logo.png
+
+  uses-material-design: true
